@@ -1,0 +1,12 @@
+
+output: build
+
+data_pack:
+  load: .
+
+
+require:
+  - bolt
+
+pipeline:
+  - mecha
