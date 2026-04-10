@@ -12,8 +12,8 @@ require:
   - bolt
 
 pipeline:
-  - mecha
   - simple_item_plugin.versioning
+  - mecha
 
 meta:
   smithed:
@@ -36,3 +36,8 @@ meta:
         implementation_prefix: "{{ project_id }}:v{{ project_version }}/"
         version_check_path: "v{{ project_version }}/calls"
         tag_path: calls
+  mecha:
+    multiline: true
+    match:
+      - "out_command:**"
+    formatting: preserve
