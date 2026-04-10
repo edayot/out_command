@@ -1,6 +1,6 @@
 [project]
 name = "out-command"
-version = "0.1.0"
+version = "0.0.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
@@ -8,4 +8,5 @@ dependencies = [
     "beet>=0.115.0",
     "bolt>=0.50.1",
     "mecha>=0.103.0",
+    "simple-item-plugin>=0.31.0",
 ]

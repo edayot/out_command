@@ -1,4 +1,7 @@
 
+id: out_command
+version: 0.0.1
+
 output: build
 
 data_pack:
@@ -10,3 +13,26 @@ require:
 
 pipeline:
   - mecha
+  - simple_item_plugin.versioning
+
+meta:
+  smithed:
+    versioning:
+      scheduled_paths:
+        - "impl/tick"
+
+      lantern_load:
+        step: load
+        tag_path: load
+        function_path: "impl/load"
+
+      refactor:
+        match: "{{ project_id }}:*"
+        find: "{{ project_id }}:impl/"
+        replace: "{{ project_id }}:v{{ project_version }}/"
+
+      api:
+        match: "{{ project_id }}:v{{ project_version }}"
+        implementation_prefix: "{{ project_id }}:v{{ project_version }}/"
+        version_check_path: "v{{ project_version }}/calls"
+        tag_path: calls

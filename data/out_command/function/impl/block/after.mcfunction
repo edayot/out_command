@@ -1,3 +1,4 @@
+# @public
 
 data remove storage out_command:main output
 data modify storage out_command:main output set from block ~ ~-1 ~ LastOutput
