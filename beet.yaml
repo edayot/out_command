@@ -6,6 +6,7 @@ output: build
 
 data_pack:
   load: .
+  zipped: true
 
 
 require:
